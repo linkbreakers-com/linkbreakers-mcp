@@ -44,8 +44,12 @@ Tools, resources and their schemas come from the hosted server: this package for
 
 On the first request, your browser opens the Linkbreakers sign-in. Once you approve, the tools appear. Tokens are stored in `~/.config/linkbreakers/mcp-oauth.json` and refreshed automatically.
 
-The MCP server accepts OAuth only: dashboard API tokens are refused, so there
-is nothing to paste. API tokens are for the REST API, the SDKs and the CLI.
+The MCP server accepts OAuth: dashboard API tokens (Settings > API) are
+refused, so there is nothing to paste. API tokens are for the REST API, the
+SDKs and the CLI. The only other credential it accepts is the workspace token
+an AI agent receives from [anonymous agent registration](https://linkbreakers.com/auth.md)
+(`linkbreakers signup` in the CLI), for agents working with nobody around to
+sign in.
 
 | Variable | Default | Purpose |
 | --- | --- | --- |
